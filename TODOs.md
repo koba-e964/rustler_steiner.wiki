@@ -1,0 +1,3 @@
+- [ ] Separate dp into chunks
+- [ ] Add datasets (ref: http://steinlib.zib.de/showset.php?B)
+- [ ] Port the tester in https://rhye.org/post/native-scheduling-erlang/ (in Erlang) to Elixir
