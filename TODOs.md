@@ -1,4 +1,4 @@
-- [ ] Separate dp into chunks
-- [ ] Add non-yielding version
+- [x] Separate dp into chunks
+- [x] Add non-yielding version
 - [ ] Add datasets (ref: http://steinlib.zib.de/showset.php?B)
-- [ ] Port the tester in https://rhye.org/post/native-scheduling-erlang/ (in Erlang) to Elixir
+- [x] Port the tester in https://rhye.org/post/native-scheduling-erlang/ (in Erlang) to Elixir
