@@ -2,3 +2,4 @@
 - [x] Add non-yielding version
 - [ ] Add datasets (ref: http://steinlib.zib.de/showset.php?B)
 - [x] Port the tester in https://rhye.org/post/native-scheduling-erlang/ (in Erlang) to Elixir
+- [ ] Use `enif_consume_timeslice` and yield when it truly needs to
